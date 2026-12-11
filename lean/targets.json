@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-132713-2C11-FeldmanWilceFiniteCliquesWithoutOmegaLimitPointCompactness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Must a topological space with the finite clique property be $\\omega$-limit-point compact? Give a counterexample by exhibiting a topological space $X$ with both properties below.\n\n1. For every orthogonality relation $R$ on $X$ that is closed in the whole product $X\\times X$, every $R$-clique in $X$ is finite.\n2. There is an infinite subset $A\\subseteq X$ such that for every $x\\in X$ there is an open set $U\\subseteq X$ with $x\\in U$ and $U\\cap A$ finite.",
+          "title": "Does the finite clique property imply omega-limit-point compactness?",
+          "value": "A counterexample settles whether the finite clique property forces omega-limit-point compactness in arbitrary topological spaces."
+        },
+        "zh": {
+          "statement": "具有有限团性质的拓扑空间必然是 $\\omega$-极限点紧的吗？请给出一个满足以下两个条件的拓扑空间 $X$ 作为反例。\n\n1. 对 $X$ 上每个在整个乘积空间 $X\\times X$ 中闭的正交关系 $R$，$X$ 中的每个 $R$-团都是有限集。\n2. 存在无限子集 $A\\subseteq X$，使得对每个 $x\\in X$，都存在开集 $U\\subseteq X$，满足 $x\\in U$ 且 $U\\cap A$ 有限。",
+          "title": "有限团性质是否蕴含欧米伽极限点紧性？",
+          "value": "一个反例即可否定有限团性质在任意拓扑空间中必然蕴含欧米伽极限点紧性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "David V. Feldman",
+          "Alexander Wilce"
+        ],
+        "locator": "Section One, page five, the first subsidiary question in Remark Two. Definition One is on page two. Definition Two and the description of omega-limit points are on page three. The verification paragraph on page twelve records the question as unresolved.",
+        "path": "README.md",
+        "prior_credit": "David V. Feldman and Alexander Wilce posed the necessity question and proved sufficiency in Lemma Two.",
+        "revision": "88aa7db66fbc7d4c15c27441e7d40553fe109195",
+        "sha256": "59d3406fde9cb198892b14da1e94b61ff1456881aab27f26e85fc9ff8d07cfe0"
+      },
+      "state": "preparing",
+      "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
+    }
+  }
 }
