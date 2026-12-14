@@ -24,6 +24,30 @@
           "value": "一个反例即可否定有限团性质在任意拓扑空间中必然蕴含欧米伽极限点紧性。"
         }
       },
+      "review": {
+        "boundary_cases": "A finite or empty carrier cannot support the required infinite subset. Empty and singleton cliques are admitted. Lemma 2 implies that a witness cannot be T1, which is compatible with quantifying over arbitrary topology.",
+        "correspondence": {
+          "conclusion": "A positive proof of the frozen proposition gives a space with the finite clique property and an infinite set without an omega-limit point. A refutation gives the universal necessity implication by classical logic.",
+          "correspondence": "The target instantiates the selected topology once. Its first conjunct is the finite clique property, and its second conjunct uses an open neighborhood with finite intersection at each point to express the failure of omega-limit-point compactness.",
+          "definitions": "Section 1 opens with symmetric irreflexive relations closed in the whole product. Definition 1 treats finiteness of each clique for one relation. Definition 2 quantifies over closed relations, and the paragraph that follows defines omega-limit points and compactness.",
+          "hypotheses": "The space has arbitrary topology. Each graph is considered under the hypothesis of global closedness of its adjacency set, and the adjacency on distinct members of each clique is expressed by IsClique.",
+          "reviewer": "site-review-2Z_obSHP6vCSij983lD6PrehV-OmpQoYCeBp5mGVoVM",
+          "scope": "The question concerns individual clique finiteness and omega-limit-point compactness in arbitrary topology. The full target has the opposite polarity from the necessity implication in the title.",
+          "source_statement": "Section 1, p. 5, first subsidiary question of Remark 2, asks whether omega-limit-point compactness is necessary for the finite clique property in the general setting."
+        },
+        "dependencies": "The mathematical interpretation uses the product topology and Mathlib's simple graphs, cliques, finiteness, and open sets. The classical conversion uses the complementary finite and infinite predicates for sets.",
+        "domains": "The carrier is an ordinary Lean Type with a chosen TopologicalSpace instance. Graphs are SimpleGraph X, and cliques, the infinite set, and neighborhoods are arbitrary subsets of X. Closedness is on X × X.",
+        "evidence": {
+          "audit_sha256": "6d0ab24524b287c00c2112654faeba7771d739921da44fbbf1c0630614879cd8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6660417dd0adc67ae61aa01b514fad4e0b242009ff08d925fb0b0e8d44b0eebf"
+        },
+        "nonvacuity": "The first conjunct ranges over every closed graph and then every clique. The second requires a genuinely infinite set and a neighborhood through every point of the same space.",
+        "preparer": "site-publication-f08be399ac0a2de577c27da8b95ab17876e95c59",
+        "reviewer": "site-review-2Z_obSHP6vCSij983lD6PrehV-OmpQoYCeBp5mGVoVM",
+        "source_sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8",
+        "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
+      },
       "source": {
         "authors": [
           "David V. Feldman",
@@ -35,7 +59,7 @@
         "revision": "f08be399ac0a2de577c27da8b95ab17876e95c59",
         "sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
     }
   }
