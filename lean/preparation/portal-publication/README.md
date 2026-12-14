@@ -22,3 +22,24 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     The topology is arbitrary, with no separation axioms assumed. An orthogonality relation is a symmetric and irreflexive binary relation. A subset $B\subseteq X$ is an $R$-clique if any two distinct points of $B$ are $R$-related. A point $x\in X$ is an $\omega$-limit point of $A\subseteq X$ if $U\cap A$ is infinite for every open neighborhood $U$ of $x$. The space is $\omega$-limit-point compact if every infinite subset has such a point.
+
+## Source attribution
+
+Authors: David V. Feldman, Alexander Wilce
+
+Location: Section One, page five, the first subsidiary question in Remark Two. Definition One is on page two. Definition Two and the description of omega-limit points are on page three. The verification paragraph on page twelve records the question as unresolved.
+
+David V. Feldman and Alexander Wilce posed the necessity question and proved sufficiency in Lemma Two.
+
+Previous manuscript commit: `88aa7db66fbc7d4c15c27441e7d40553fe109195`
+
+## 中文题名
+
+有限团性质是否蕴含欧米伽极限点紧性？
+
+## 中文题面
+
+具有有限团性质的拓扑空间必然是 $\omega$-极限点紧的吗？请给出一个满足以下两个条件的拓扑空间 $X$ 作为反例。
+
+1. 对 $X$ 上每个在整个乘积空间 $X\times X$ 中闭的正交关系 $R$，$X$ 中的每个 $R$-团都是有限集。
+2. 存在无限子集 $A\subseteq X$，使得对每个 $x\in X$，都存在开集 $U\subseteq X$，满足 $x\in U$ 且 $U\cap A$ 有限。
