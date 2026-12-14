@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Finite spaces are automatically omega-limit-point compact. In T1 spaces Lemma 2 gives necessity, so any actual counterexample is non-T1, as contemplated in Remark 2.",
+      "clause": "necessity-counterexample",
+      "conclusion": "The two conjuncts affirm the antecedent and negate the consequent. A proof settles the paper question negatively and a refutation settles it affirmatively by classical quantifier negation.",
+      "definitions": "Necessity of omega-limit-point compactness for the finite clique property means that each space with the latter property has the former property, as defined on p. 3.",
+      "dependencies": "The reading uses Definition 2 and the definition immediately below it, with classical logic to convert between failure of an implication and an existential counterexample.",
+      "hypotheses": "The chosen TopologicalSpace is arbitrary and installed by letI. The question in Remark 2 concerns general spaces, so no separation axiom is added.",
+      "nonvacuity": "The witness must inhabit the same topology for both conjuncts and admit an infinite subset. The countable carrier of the reviewed mathematical example fits the Lean Type domain.",
+      "quantifiers": "The source asks for a universal implication over topological spaces. The Lean existential chooses both the carrier and its topology and then gives both conditions on that one choice.",
+      "scope_and_credit": "This clause is the first subsidiary question in Remark 2. Feldman and Wilce proved sufficiency in Lemma 2(b) and recorded the necessity question as unresolved in v1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty relation is allowed and its cliques have at most one point. Closedness relative to the complement of the diagonal would change the graph domain.",
+      "clause": "finite-clique-property",
+      "conclusion": "Each clique is finite individually. Definition 1 uses exactly this property and Definition 2 requires it for every closed orthogonality relation.",
+      "definitions": "SimpleGraph gives symmetric, irreflexive adjacency. IsClique asserts adjacency for each pair of distinct members. The pair set is precisely the graph of that relation in the full product.",
+      "dependencies": "The product topology comes from letI, and Mathlib's SimpleGraph and IsClique encode the symmetry, irreflexivity, and distinct-pair conditions from pp. 1–2.",
+      "hypotheses": "IsClosed is evaluated for the full product of the chosen topology with itself. A set is required to be finite when it is a clique for a graph satisfying this closedness condition.",
+      "nonvacuity": "The graph quantifier cannot be met by exhibiting one convenient graph. It requires control of the size of every clique for any graph satisfying the closedness condition.",
+      "quantifiers": "The Lean fragment quantifies universally first over all simple graphs with globally closed adjacency and then over all sets that are cliques of each such graph.",
+      "scope_and_credit": "This is the finite clique property of Definitions 1 and 2. Bounded clique size and finite open chromatic number are separate properties considered elsewhere in the same paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The neighborhood may have empty or nonempty finite intersection, and the point may lie outside the infinite set. Both cases occur within the quantification in the source definition.",
+      "clause": "failure-of-omega-limit-point-compactness",
+      "conclusion": "No point of the ambient space is an omega-limit point of the chosen infinite set. This is exactly the failure of the definition of omega-limit-point compactness.",
+      "definitions": "The source defines an omega-limit point by infinite intersection with every open neighborhood. Negating that condition gives an open neighborhood with finite intersection.",
+      "dependencies": "The equivalence uses classical quantifier negation and the fact that, for a set, failure of infinitude is finiteness. The local open-set condition uses the same topology as the first conjunct.",
+      "hypotheses": "A.Infinite in the second conjunct supplies the infinite set. IsOpen U and x ∈ U together specify an open neighborhood in the chosen topology.",
+      "nonvacuity": "The requirement of an infinite witness set prevents finite spaces from satisfying this conjunct. The universal point quantifier excludes omega-limit points anywhere in the carrier.",
+      "quantifiers": "One infinite subset is chosen first. For every ambient point, a possibly different open set containing that point must have finite intersection with the chosen subset.",
+      "scope_and_credit": "This uses the definition after Definition 2 on p. 3. The ordinary limit-point condition in Lemma 2(a) concerns a distinct implication.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6660417dd0adc67ae61aa01b514fad4e0b242009ff08d925fb0b0e8d44b0eebf",
+  "repository": "lean4human/L4H-20261211-132713-2C11-FeldmanWilceFiniteCliquesWithoutOmegaLimitPointCompactness",
+  "reviewer_operation": "site-review-2Z_obSHP6vCSij983lD6PrehV-OmpQoYCeBp5mGVoVM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed first arXiv version places the necessity question in the first subsidiary question of Remark 2 on p. 5 and records it as unresolved on p. 12. Pages 1–3 define the closed relations, cliques, finite clique property, and omega-limit points. A proof of the exact frozen existential gives a negative answer with a witness. Its negation yields the necessity implication on the stated domain by classical logic. Both titles ask that implication in plain text, and both statements specify the same witness. The single open-as-of citation in revision 3 supports the question and the stated date.",
+  "source_digest": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8",
+  "target_id": "proposition"
+}

@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Must a topological space with the finite clique property be $\\omega$-limit-point compact? Give a counterexample by exhibiting a topological space $X$ with both properties below.",
+      "id": "necessity-counterexample",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ (X : Type) (topology : TopologicalSpace X),\n    letI : TopologicalSpace X := topology\n    (∀ G : SimpleGraph X, IsClosed {p : X × X | G.Adj p.1 p.2} →\n      ∀ A : Set X, G.IsClique A → A.Finite) ∧\n    ∃ A : Set X, A.Infinite ∧\n      ∀ x : X, ∃ U : Set X, IsOpen U ∧ x ∈ U ∧ (U ∩ A).Finite",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1. For every orthogonality relation $R$ on $X$ that is closed in the whole product $X\\times X$, every $R$-clique in $X$ is finite.",
+      "id": "finite-clique-property",
+      "lean_fragment": "    (∀ G : SimpleGraph X, IsClosed {p : X × X | G.Adj p.1 p.2} →\n      ∀ A : Set X, G.IsClique A → A.Finite) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2. There is an infinite subset $A\\subseteq X$ such that for every $x\\in X$ there is an open set $U\\subseteq X$ with $x\\in U$ and $U\\cap A$ finite.",
+      "id": "failure-of-omega-limit-point-compactness",
+      "lean_fragment": "    ∃ A : Set X, A.Infinite ∧\n      ∀ x : X, ∃ U : Set X, IsOpen U ∧ x ∈ U ∧ (U ∩ A).Finite",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f08be399ac0a2de577c27da8b95ab17876e95c59",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target expresses the existence of a counterexample on one topological space. Its two conditions quantify over all closed orthogonality relations and exhibit an infinite set without an omega-limit point.",
+      "credit": "David V. Feldman and Alexander Wilce posed this question in Section 1, Remark 2, of the first arXiv version. Lemma 2(b) proves the reverse implication and the verification paragraph records this direction as unresolved in that version.",
+      "motivation": "Feldman and Wilce asked whether finiteness of cliques for all closed orthogonality relations forces omega-limit-point compactness for arbitrary topological spaces.",
+      "statement": "Must a topological space with the finite clique property be $\\omega$-limit-point compact? Give a counterexample by exhibiting a topological space $X$ with both properties below.\n\n1. For every orthogonality relation $R$ on $X$ that is closed in the whole product $X\\times X$, every $R$-clique in $X$ is finite.\n2. There is an infinite subset $A\\subseteq X$ such that for every $x\\in X$ there is an open set $U\\subseteq X$ with $x\\in U$ and $U\\cap A$ finite.",
+      "title": "Does the finite clique property imply omega-limit-point compactness?"
+    },
+    "zh": {
+      "contribution": "Lean 命题要求在同一拓扑空间上验证反例的两项条件，并保留对全部闭正交关系和全部候选极限点的量化。",
+      "credit": "David V. Feldman 与 Alexander Wilce 在第一版预印本第一节备注二提出此问。引理二证明了反向蕴含，第十二页的形式化验证段记载本方向在该版未解。",
+      "motivation": "Feldman 与 Wilce 询问，在任意拓扑空间中，所有闭正交关系的团均有限是否足以推出欧米伽极限点紧性。",
+      "statement": "具有有限团性质的拓扑空间必然是 $\\omega$-极限点紧的吗？请给出一个满足以下两个条件的拓扑空间 $X$ 作为反例。\n\n1. 对 $X$ 上每个在整个乘积空间 $X\\times X$ 中闭的正交关系 $R$，$X$ 中的每个 $R$-团都是有限集。\n2. 存在无限子集 $A\\subseteq X$，使得对每个 $x\\in X$，都存在开集 $U\\subseteq X$，满足 $x\\in U$ 且 $U\\cap A$ 有限。",
+      "title": "有限团性质是否蕴含欧米伽极限点紧性？"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-132713-2C11-FeldmanWilceFiniteCliquesWithoutOmegaLimitPointCompactness",
+  "review_scope": {
+    "boundary_cases": "A finite or empty carrier cannot support the required infinite subset. Empty and singleton cliques are admitted. Lemma 2 implies that a witness cannot be T1, which is compatible with quantifying over arbitrary topology.",
+    "correspondence": {
+      "conclusion": "A positive proof of the frozen proposition gives a space with the finite clique property and an infinite set without an omega-limit point. A refutation gives the universal necessity implication by classical logic.",
+      "correspondence": "The target instantiates the selected topology once. Its first conjunct is the finite clique property, and its second conjunct uses an open neighborhood with finite intersection at each point to express the failure of omega-limit-point compactness.",
+      "definitions": "Section 1 opens with symmetric irreflexive relations closed in the whole product. Definition 1 treats finiteness of each clique for one relation. Definition 2 quantifies over closed relations, and the paragraph that follows defines omega-limit points and compactness.",
+      "hypotheses": "The space has arbitrary topology. Each graph is considered under the hypothesis of global closedness of its adjacency set, and the adjacency on distinct members of each clique is expressed by IsClique.",
+      "reviewer": "site-review-2Z_obSHP6vCSij983lD6PrehV-OmpQoYCeBp5mGVoVM",
+      "scope": "The question concerns individual clique finiteness and omega-limit-point compactness in arbitrary topology. The full target has the opposite polarity from the necessity implication in the title.",
+      "source_statement": "Section 1, p. 5, first subsidiary question of Remark 2, asks whether omega-limit-point compactness is necessary for the finite clique property in the general setting."
+    },
+    "dependencies": "The mathematical interpretation uses the product topology and Mathlib's simple graphs, cliques, finiteness, and open sets. The classical conversion uses the complementary finite and infinite predicates for sets.",
+    "domains": "The carrier is an ordinary Lean Type with a chosen TopologicalSpace instance. Graphs are SimpleGraph X, and cliques, the infinite set, and neighborhoods are arbitrary subsets of X. Closedness is on X × X.",
+    "nonvacuity": "The first conjunct ranges over every closed graph and then every clique. The second requires a genuinely infinite set and a neighborhood through every point of the same space.",
+    "preparer": "site-publication-f08be399ac0a2de577c27da8b95ab17876e95c59",
+    "reviewer": "site-review-2Z_obSHP6vCSij983lD6PrehV-OmpQoYCeBp5mGVoVM",
+    "source_sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8",
+    "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David V. Feldman",
+      "Alexander Wilce"
+    ],
+    "locator": "Section One, page five, the first subsidiary question in Remark Two. Definition One is on page two. Definition Two and the description of omega-limit points are on page three. The verification paragraph on page twelve records the question as unresolved.",
+    "path": "README.md",
+    "prior_credit": "David V. Feldman and Alexander Wilce posed the necessity question and proved sufficiency in Lemma Two.",
+    "revision": "f08be399ac0a2de577c27da8b95ab17876e95c59",
+    "sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8"
+  },
+  "source_digest": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8",
+  "sources": {
+    "README.md": {
+      "sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∃ (X : Type) (topology : TopologicalSpace X),\n    letI : TopologicalSpace X := topology\n    (∀ G : SimpleGraph X, IsClosed {p : X × X | G.Adj p.1 p.2} →\n      ∀ A : Set X, G.IsClique A → A.Finite) ∧\n    ∃ A : Set X, A.Infinite ∧\n      ∀ x : X, ∃ U : Set X, IsOpen U ∧ x ∈ U ∧ (U ∩ A).Finite\n",
+    "state": "preparing",
+    "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
+  },
+  "target_id": "proposition"
+}
