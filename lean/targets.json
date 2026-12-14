@@ -32,8 +32,8 @@
         "locator": "Section One, page five, the first subsidiary question in Remark Two. Definition One is on page two. Definition Two and the description of omega-limit points are on page three. The verification paragraph on page twelve records the question as unresolved.",
         "path": "README.md",
         "prior_credit": "David V. Feldman and Alexander Wilce posed the necessity question and proved sufficiency in Lemma Two.",
-        "revision": "88aa7db66fbc7d4c15c27441e7d40553fe109195",
-        "sha256": "59d3406fde9cb198892b14da1e94b61ff1456881aab27f26e85fc9ff8d07cfe0"
+        "revision": "f08be399ac0a2de577c27da8b95ab17876e95c59",
+        "sha256": "5cab6acc8022b564d9d22496908d3fb900d7ecf8f470a0d9c9676ff95e807fe8"
       },
       "state": "preparing",
       "target_digest": "4bb92c69cdf63b0bafa90032064f48e67b0e12ca9e2ae1875ae07dea5f69e33b"
